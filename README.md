@@ -41,3 +41,12 @@ PixelPay adalah prototipe antarmuka, bukan layanan transaksi yang telah diverifi
 <div align="center">
   <sub>Dikembangkan oleh <a href="https://github.com/lamberthrumpaidus/lamberthrumpaidus">Lamberth Rumpaidus</a></sub>
 </div>
+
+
+---
+
+## Akses Resmi
+
+- **Website Utama**: [https://lamberthrumpaidus.tech/pixelpay/](https://lamberthrumpaidus.tech/pixelpay/)
+- **Portofolio Gateway**: [https://lamberthrumpaidus.tech/](https://lamberthrumpaidus.tech/)
+- **Kredit**: Create by LamberthRumpaidus
